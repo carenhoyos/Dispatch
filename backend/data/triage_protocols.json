@@ -1,0 +1,279 @@
+{
+  "clf": [
+    [
+      "01",
+      "ROJO",
+      "Dolor torácico",
+      "Shock"
+    ],
+    [
+      "01",
+      "ROJO",
+      "Disnea en adulto",
+      "Respiración inadecuada"
+    ],
+    [
+      "01",
+      "ROJO",
+      "Adulto con alteración de conciencia",
+      "Paciente que no responde"
+    ],
+    [
+      "01",
+      "ROJO",
+      "Paro / colapso",
+      "Sin pulso"
+    ],
+    [
+      "01",
+      "ROJO",
+      "Alergia",
+      "Compromiso de vía aérea"
+    ],
+    [
+      "01",
+      "ROJO",
+      "Hemorragia",
+      "Hemorragia exanguinante"
+    ],
+    [
+      "01",
+      "ROJO",
+      "Déficit neurológico",
+      "Déficit neurológico agudo con alteración de conciencia"
+    ],
+    [
+      "02",
+      "NARANJA",
+      "Dolor torácico",
+      "Dolor precordial o cardiaco"
+    ],
+    [
+      "02",
+      "NARANJA",
+      "Convulsiones",
+      "Convulsión activa o reciente"
+    ],
+    [
+      "02",
+      "NARANJA",
+      "Asma / disnea",
+      "Saturación baja"
+    ],
+    [
+      "02",
+      "NARANJA",
+      "Diabetes",
+      "Hipoglicemia"
+    ],
+    [
+      "02",
+      "NARANJA",
+      "Desmayo / colapso",
+      "Alteración de conciencia transitoria"
+    ],
+    [
+      "02",
+      "NARANJA",
+      "Intoxicación",
+      "Ingesta de alto riesgo"
+    ],
+    [
+      "02",
+      "NARANJA",
+      "Disnea en adulto",
+      "Dificultad respiratoria marcada"
+    ],
+    [
+      "02",
+      "NARANJA",
+      "Cefalea",
+      "Inicio súbito y dolor intenso"
+    ],
+    [
+      "07",
+      "AMARILLO",
+      "Dolor abdominal en adulto",
+      "Dolor moderado"
+    ],
+    [
+      "07",
+      "AMARILLO",
+      "Disnea en adulto",
+      "Fiebre con dificultad respiratoria leve"
+    ],
+    [
+      "07",
+      "AMARILLO",
+      "Hipertensión",
+      "Cifras elevadas con síntomas leves"
+    ],
+    [
+      "07",
+      "AMARILLO",
+      "Trauma craneal",
+      "Pérdida de conciencia breve recuperada"
+    ],
+    [
+      "07",
+      "AMARILLO",
+      "Heridas",
+      "Sangrado no controlable con presión leve"
+    ],
+    [
+      "07",
+      "AMARILLO",
+      "Problema de salud mental",
+      "Angustia marcada"
+    ],
+    [
+      "07",
+      "AMARILLO",
+      "Caídas",
+      "Deformidad o dolor moderado en extremidad"
+    ],
+    [
+      "07",
+      "AMARILLO",
+      "Diarrea y vómitos",
+      "Signos de deshidratación"
+    ],
+    [
+      "03",
+      "VERDE",
+      "Adulto con mal estado general",
+      "Fiebre"
+    ],
+    [
+      "03",
+      "VERDE",
+      "Síntomas respiratorios",
+      "Tos y congestión sin dificultad respiratoria"
+    ],
+    [
+      "03",
+      "VERDE",
+      "Diarrea y vómitos",
+      "Vómito o diarrea sin deshidratación"
+    ],
+    [
+      "03",
+      "VERDE",
+      "Problemas urinarios",
+      "Disuria"
+    ],
+    [
+      "03",
+      "VERDE",
+      "Dolor de espalda",
+      "Dolor leve a moderado reciente"
+    ],
+    [
+      "03",
+      "VERDE",
+      "Cefalea",
+      "Dolor leve a moderado"
+    ],
+    [
+      "03",
+      "VERDE",
+      "Problemas en extremidades",
+      "Dolor leve tras torcedura"
+    ],
+    [
+      "03",
+      "VERDE",
+      "Erupciones cutáneas",
+      "Prurito"
+    ],
+    [
+      "03",
+      "VERDE",
+      "Diarrea y vómitos",
+      "Náuseas"
+    ],
+    [
+      "06",
+      "AZUL",
+      "Síntomas respiratorios",
+      "Síntomas leves de resfriado"
+    ],
+    [
+      "06",
+      "AZUL",
+      "Problemas oculares",
+      "Ojo rojo sin dolor ni pérdida visual"
+    ],
+    [
+      "06",
+      "AZUL",
+      "Dolor abdominal en adulto",
+      "Malestar leve de larga evolución"
+    ],
+    [
+      "06",
+      "AZUL",
+      "Solicitud administrativa",
+      "Renovación de fórmula"
+    ],
+    [
+      "06",
+      "AZUL",
+      "Erupciones cutáneas",
+      "Problema reciente leve"
+    ],
+    [
+      "06",
+      "AZUL",
+      "Adulto con mal estado general",
+      "Sin discriminadores de mayor nivel"
+    ]
+  ],
+  "nt": {
+    "Dolor torácico|Shock": "<b>Qué es:</b> Falla grave de la circulación: el cuerpo no recibe suficiente sangre. · <b>Señales:</b> piel pálida, fría y sudorosa; mucha debilidad; confusión · <b>Pregunte:</b> «¿Está pálido, sudando frío o casi no puede hablar?» · <b>Prioridad:</b> Pone la vida en riesgo: emergencia 01.",
+    "Disnea en adulto|Respiración inadecuada": "<b>Qué es:</b> La respiración no alcanza para llevar oxígeno al cuerpo. · <b>Señales:</b> frases entrecortadas, labios morados, respira muy rápido o con esfuerzo · <b>Pregunte:</b> «¿Puede decir una frase completa sin ahogarse? ¿Tiene los labios morados?» · <b>Prioridad:</b> La falta de oxígeno es riesgo vital: 01.",
+    "Adulto con alteración de conciencia|Paciente que no responde": "<b>Qué es:</b> La persona no reacciona cuando se le habla o se le mueve. · <b>Señales:</b> ojos cerrados, no contesta, no responde al llamado · <b>Pregunte:</b> «¿Abre los ojos si le habla fuerte? ¿Respira?» · <b>Prioridad:</b> Sin respuesta puede ser riesgo vital: 01.",
+    "Paro / colapso|Sin pulso": "<b>Qué es:</b> El corazón dejó de bombear sangre de forma efectiva. · <b>Señales:</b> no responde, no respira o solo boquea, sin pulso · <b>Pregunte:</b> «¿Respira? ¿Se le siente el pulso? ¿Alguien puede ayudar a mantenerlo acostado y seguro?» · <b>Prioridad:</b> Es el caso más crítico: 01, asignación inmediata.",
+    "Alergia|Compromiso de vía aérea": "<b>Qué es:</b> Reacción alérgica que inflama o cierra la garganta. · <b>Señales:</b> labios, lengua o cara hinchados; ronquera; dificultad para tragar o respirar · <b>Pregunte:</b> «¿Se le hinchó la cara o la lengua? ¿Le cuesta respirar o tragar?» · <b>Prioridad:</b> La vía respiratoria puede cerrarse en minutos: 01.",
+    "Hemorragia|Hemorragia exanguinante": "<b>Qué es:</b> Sangrado tan abundante que puede dejar a la persona sin sangre suficiente. · <b>Señales:</b> sangre que brota o empapa la ropa, charco, palidez, mareo · <b>Pregunte:</b> «¿El sangrado es continuo o a chorro? ¿Puede presionar la herida con un paño limpio?» · <b>Prioridad:</b> La pérdida rápida de sangre es riesgo vital: 01.",
+    "Déficit neurológico|Déficit neurológico agudo con alteración de conciencia": "<b>Qué es:</b> Falla repentina del cerebro (como un derrame) junto con somnolencia o confusión. · <b>Señales:</b> cara torcida, brazo o pierna débil, habla enredada, adormecimiento · <b>Pregunte:</b> «¿Desde cuándo empezó? ¿Sonríe parejo y levanta ambos brazos?» · <b>Prioridad:</b> Cada minuto cuenta: 01.",
+    "Dolor torácico|Dolor precordial o cardiaco": "<b>Qué es:</b> Dolor u opresión en el pecho que puede venir del corazón. · <b>Señales:</b> mano en el pecho, dolor que baja al brazo o a la mandíbula, sudor, náuseas · <b>Pregunte:</b> «¿Es una opresión? ¿Se va al brazo o a la mandíbula? ¿Hace cuánto empezó?» · <b>Prioridad:</b> Posible problema del corazón: urgencia 02.",
+    "Convulsiones|Convulsión activa o reciente": "<b>Qué es:</b> Movimientos involuntarios del cuerpo por una descarga en el cerebro. · <b>Señales:</b> sacudidas, cuerpo rígido, ojos en blanco, confusión o sueño después · <b>Pregunte:</b> «¿Sigue convulsionando o ya paró? ¿Cuánto duró?» · <b>Prioridad:</b> Puede repetirse o afectar la respiración: 02.",
+    "Asma / disnea|Saturación baja": "<b>Qué es:</b> El oxígeno en la sangre está por debajo de lo normal. · <b>Señales:</b> oxímetro de dedo con valor bajo, silbido al respirar, labios algo morados · <b>Pregunte:</b> «Si tiene oxímetro: ¿qué número marca? ¿Usó el inhalador y no mejora?» · <b>Prioridad:</b> Poco oxígeno puede empeorar rápido: 02.",
+    "Diabetes|Hipoglicemia": "<b>Qué es:</b> Azúcar muy baja en la sangre. · <b>Señales:</b> sudor frío, temblor, confusión, irritabilidad, somnolencia · <b>Pregunte:</b> «¿Es diabético? ¿Está despierto y puede tragar? ¿Ya comió?» · <b>Prioridad:</b> Puede perder el conocimiento: 02.",
+    "Desmayo / colapso|Alteración de conciencia transitoria": "<b>Qué es:</b> Pérdida breve del conocimiento o casi desmayo. · <b>Señales:</b> se cayó o se desvaneció, ya despertó pero está pálido o confuso · <b>Pregunte:</b> «¿Cuánto duró? ¿Ya está despierto y habla normal?» · <b>Prioridad:</b> Puede ser señal de algo serio: 02.",
+    "Intoxicación|Ingesta de alto riesgo": "<b>Qué es:</b> Tragó una sustancia o medicamento que puede hacer mucho daño. · <b>Señales:</b> envase vacío cerca, somnolencia, vómito, olor químico · <b>Pregunte:</b> «¿Qué tomó y cuánta cantidad? ¿Hace cuánto?» · <b>Prioridad:</b> Algunas sustancias dañan rápido: 02.",
+    "Disnea en adulto|Dificultad respiratoria marcada": "<b>Qué es:</b> Le cuesta mucho respirar, aunque todavía lo logra. · <b>Señales:</b> se agita al hablar, usa los hombros para respirar, no puede acostarse · <b>Pregunte:</b> «¿Puede hablar de corrido? ¿Empeora al moverse?» · <b>Prioridad:</b> Puede empeorar pronto: 02.",
+    "Cefalea|Inicio súbito y dolor intenso": "<b>Qué es:</b> Dolor de cabeza que aparece de golpe y es muy fuerte. · <b>Señales:</b> se agarra la cabeza, vómito, molestia con la luz, \"el peor dolor de mi vida\" · <b>Pregunte:</b> «¿Empezó de repente? ¿Había tenido uno igual?» · <b>Prioridad:</b> Puede indicar un problema serio en el cerebro: 02.",
+    "Dolor abdominal en adulto|Dolor moderado": "<b>Qué es:</b> Dolor de barriga que molesta bastante pero se tolera. · <b>Señales:</b> se encoge, camina con cuidado, puede tener náuseas · <b>Pregunte:</b> «¿Dónde le duele? ¿Hay fiebre o vómito? ¿Hace cuánto?» · <b>Prioridad:</b> Necesita valoración pronta sin riesgo inmediato: 07.",
+    "Disnea en adulto|Fiebre con dificultad respiratoria leve": "<b>Qué es:</b> Fiebre acompañada de respiración algo agitada. · <b>Señales:</b> respira un poco más rápido, tos, cansancio · <b>Pregunte:</b> «¿Cuánta fiebre tiene? ¿Se agita al caminar o al hablar?» · <b>Prioridad:</b> Puede empeorar; pasa por encima de una consulta: 07.",
+    "Hipertensión|Cifras elevadas con síntomas leves": "<b>Qué es:</b> Presión alta medida, con molestias suaves. · <b>Señales:</b> dolor de cabeza leve, mareo, zumbido en los oídos · <b>Pregunte:</b> «¿Qué cifras marcó? ¿Tiene dolor de pecho o falta de aire?» · <b>Prioridad:</b> Sin señales graves pero requiere control: 07.",
+    "Trauma craneal|Pérdida de conciencia breve recuperada": "<b>Qué es:</b> Golpe en la cabeza con un desmayo corto del que ya se recuperó. · <b>Señales:</b> chichón, mareo, dolor de cabeza, vómito · <b>Pregunte:</b> «¿Se desmayó? ¿Cuánto? ¿Ahora está lúcido o somnoliento?» · <b>Prioridad:</b> Puede haber una lesión que no se ve: 07.",
+    "Heridas|Sangrado no controlable con presión leve": "<b>Qué es:</b> Herida que sigue sangrando aunque se presione suave. · <b>Señales:</b> gasa o paño que se empapa, herida abierta · <b>Pregunte:</b> «¿Está presionando con un paño limpio? ¿Cuánto lleva sangrando?» · <b>Prioridad:</b> Necesita atención antes de perder más sangre: 07.",
+    "Problema de salud mental|Angustia marcada": "<b>Qué es:</b> Malestar emocional intenso que desborda a la persona. · <b>Señales:</b> llanto, temblor, agitación, respiración rápida, miedo intenso · <b>Pregunte:</b> «¿Está acompañado y seguro? ¿Hay riesgo de que se haga daño o dañe a otros?» · <b>Prioridad:</b> Requiere acompañamiento pronto: 07.",
+    "Caídas|Deformidad o dolor moderado en extremidad": "<b>Qué es:</b> Caída con un brazo o pierna que se ve torcido o duele bastante. · <b>Señales:</b> hinchazón, forma extraña, no puede apoyar ni mover · <b>Pregunte:</b> «¿Puede mover o apoyar la pierna o el brazo? ¿Se ve torcido?» · <b>Prioridad:</b> Posible fractura, a veces requiere traslado: 07.",
+    "Diarrea y vómitos|Signos de deshidratación": "<b>Qué es:</b> El cuerpo perdió mucho líquido. · <b>Señales:</b> boca seca, poca orina, ojos hundidos, mareo al pararse · <b>Pregunte:</b> «¿Ha podido tomar líquidos? ¿Hace cuánto no orina?» · <b>Prioridad:</b> Puede requerir traslado: 07.",
+    "Adulto con mal estado general|Fiebre": "<b>Qué es:</b> Temperatura alta con malestar. · <b>Señales:</b> cuerpo caliente, escalofríos, decaimiento · <b>Pregunte:</b> «¿Qué temperatura marca? ¿Hace cuántos días? ¿Le cuesta respirar?» · <b>Prioridad:</b> Sin señales graves: consulta 03.",
+    "Síntomas respiratorios|Tos y congestión sin dificultad respiratoria": "<b>Qué es:</b> Gripa con tos y nariz tapada, pero respira bien. · <b>Señales:</b> tos, mocos, voz nasal, habla sin ahogarse · <b>Pregunte:</b> «¿Respira con normalidad? ¿Tiene fiebre alta?» · <b>Prioridad:</b> Respira bien: 03.",
+    "Diarrea y vómitos|Vómito o diarrea sin deshidratación": "<b>Qué es:</b> Malestar de estómago, pero se mantiene hidratado. · <b>Señales:</b> evacuaciones sueltas o vómito, toma líquidos · <b>Pregunte:</b> «¿Retiene los líquidos? ¿Orina con normalidad?» · <b>Prioridad:</b> Sin pérdida grave de líquidos: 03.",
+    "Problemas urinarios|Disuria": "<b>Qué es:</b> Ardor o dolor al orinar. · <b>Señales:</b> molestia al orinar, ganas frecuentes · <b>Pregunte:</b> «¿Hay fiebre o sangre en la orina?» · <b>Prioridad:</b> Molestia común sin riesgo inmediato: 03.",
+    "Dolor de espalda|Dolor leve a moderado reciente": "<b>Qué es:</b> Dolor de espalda reciente que se tolera. · <b>Señales:</b> camina con rigidez, molestia al agacharse · <b>Pregunte:</b> «¿Hubo un golpe? ¿Tiene debilidad o adormecimiento en las piernas?» · <b>Prioridad:</b> Sin señales de alarma: 03.",
+    "Cefalea|Dolor leve a moderado": "<b>Qué es:</b> Dolor de cabeza común. · <b>Señales:</b> molestia, sensibilidad a la luz · <b>Pregunte:</b> «¿Empezó de golpe? ¿Hay vómito o fiebre?» · <b>Prioridad:</b> Si no es súbito ni intenso: 03.",
+    "Problemas en extremidades|Dolor leve tras torcedura": "<b>Qué es:</b> Dolor en tobillo, muñeca u otra articulación después de torcerse. · <b>Señales:</b> leve hinchazón, puede apoyar · <b>Pregunte:</b> «¿Puede apoyar y mover? ¿Se ve deformado?» · <b>Prioridad:</b> Sin deformidad: 03.",
+    "Erupciones cutáneas|Prurito": "<b>Qué es:</b> Picazón en la piel. · <b>Señales:</b> rascado, enrojecimiento, ronchas · <b>Pregunte:</b> «¿Hay hinchazón de la cara o falta de aire?» · <b>Prioridad:</b> Sin otros síntomas: 03.",
+    "Diarrea y vómitos|Náuseas": "<b>Qué es:</b> Ganas de vomitar sin llegar a hacerlo. · <b>Señales:</b> palidez, malestar, saliva abundante · <b>Pregunte:</b> «¿Ha vomitado? ¿Puede tomar líquidos?» · <b>Prioridad:</b> Molestia leve: 03.",
+    "Síntomas respiratorios|Síntomas leves de resfriado": "<b>Qué es:</b> Resfriado común. · <b>Señales:</b> estornudos, congestión leve · <b>Pregunte:</b> «¿Tiene fiebre o le cuesta respirar?» · <b>Prioridad:</b> Puede orientarse por teléfono: 06.",
+    "Problemas oculares|Ojo rojo sin dolor ni pérdida visual": "<b>Qué es:</b> Ojo enrojecido, sin dolor y viendo bien. · <b>Señales:</b> enrojecimiento, lagrimeo · <b>Pregunte:</b> «¿Ve bien? ¿Le duele?» · <b>Prioridad:</b> Sin riesgo para la visión: 06.",
+    "Dolor abdominal en adulto|Malestar leve de larga evolución": "<b>Qué es:</b> Molestia de barriga leve que lleva tiempo. · <b>Señales:</b> cólico leve, pesadez · <b>Pregunte:</b> «¿Hace cuánto lo tiene? ¿Ha empeorado?» · <b>Prioridad:</b> No es un dolor agudo: 06.",
+    "Solicitud administrativa|Renovación de fórmula": "<b>Qué es:</b> Un trámite: no hay síntomas que atender. · <b>Señales:</b> no aplica · <b>Pregunte:</b> «¿Qué necesita renovar?» · <b>Prioridad:</b> No es una urgencia: 06.",
+    "Erupciones cutáneas|Problema reciente leve": "<b>Qué es:</b> Cambio leve en la piel de aparición reciente. · <b>Señales:</b> manchas o brotes leves · <b>Pregunte:</b> «¿Hay fiebre, hinchazón o falta de aire?» · <b>Prioridad:</b> Sin señales de alarma: 06.",
+    "Adulto con mal estado general|Sin discriminadores de mayor nivel": "<b>Qué es:</b> Malestar general sin ninguna señal de alarma. · <b>Señales:</b> cansancio, decaimiento · <b>Pregunte:</b> «¿Tiene algún síntoma específico, fiebre o dolor?» · <b>Prioridad:</b> Sin señales de mayor gravedad: 06."
+  },
+  "mods": [
+    "Paciente menor de 1 año o mayor de 75 años",
+    "Embarazo con síntomas asociados",
+    "Enfermedad de base de alto riesgo (cardiopatía, EPOC, inmunosupresión)",
+    "Evento en vía pública o trauma de alta energía",
+    "Imposibilidad de comunicarse con el paciente o información poco confiable"
+  ]
+}
